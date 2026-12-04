@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f9d3de">
+<title>For Akanksha ♡ Happy 17th Birthday</title>
+<meta name="description" content="A little birthday world, made for Akanksha.">
+<link rel="icon" href="assets/flowers/peony.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="petals" aria-hidden="true"></div>
+
+<button id="music" class="music" type="button" aria-pressed="false" aria-label="Play music">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="ic-note" d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle class="ic-note" cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle class="ic-note" cx="16.5" cy="16" r="2.5" fill="currentColor"/><path class="ic-off" d="M3 3l18 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  <span class="music-label">Music off</span>
+</button>
+
+<main>
+
+<!-- ============ 1 · WELCOME ============ -->
+<section id="welcome" class="sec s-welcome" data-guide="welcome">
+  <img class="deco" src="assets/flowers/peony.svg" alt="" style="--x:-12%;--y:-6%;--s:min(52vw,300px);--r:-14deg;opacity:.55">
+  <img class="deco" src="assets/flowers/peony.svg" alt="" style="--x:74%;--y:60%;--s:min(46vw,260px);--r:22deg;opacity:.5">
+  <img class="deco float" src="assets/stickers/clover.svg" alt="" style="--x:12%;--y:50%;--s:34px;--r:-10deg;--d:7s">
+  <img class="deco float" src="assets/stickers/grimoire.svg" alt="" style="--x:80%;--y:20%;--s:44px;--r:12deg;--d:8s">
+  <img class="deco twinkle" src="assets/stickers/sparkle.svg" alt="" style="--x:22%;--y:16%;--s:22px;--r:0deg">
+  <img class="deco twinkle" src="assets/stickers/star.svg" alt="" style="--x:66%;--y:44%;--s:20px;--r:14deg;--d:3.4s">
+
+  <div class="wrap center">
+    <p class="kicker">Akanksha is turning 17 on 8 December</p>
+    <h1>Hey Akanksha!<br>Something special awaits you... <span class="heart">♡</span></h1>
+    <p class="lead">A little pink world, made just for you by Harshit. Your panda friend is already waiting.</p>
+    <button id="begin" class="btn" type="button">Begin the surprise</button>
+  </div>
+</section>
+
+<!-- ============ 2 · CAKE ============ -->
+<section id="cake" class="sec s-cake" data-guide="cake">
+  <img class="deco float" src="assets/stickers/clover.svg" alt="" style="--x:6%;--y:10%;--s:30px;--r:18deg;--d:6s">
+  <img class="deco float" src="assets/stickers/star.svg" alt="" style="--x:88%;--y:14%;--s:24px;--r:-8deg;--d:7s">
+  <img class="deco" src="assets/stickers/grimoire.svg" alt="" style="--x:84%;--y:66%;--s:40px;--r:-14deg">
+  <img class="deco twinkle" src="assets/stickers/sparkle.svg" alt="" style="--x:10%;--y:58%;--s:20px">
+
+  <div class="wrap center">
+    <h2 id="cake-title">Make a wish, Akanksha</h2>
+    <p class="lead small">Chocolate cake, because obviously.</p>
+
+    <div class="cake-stage">
+      <svg id="cakeSvg" viewBox="0 0 340 320" role="img" aria-label="A chocolate birthday cake with pink frosting, peonies and number candles 1 and 7">
+        <defs>
+          <linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#ffd978"/><stop offset="1" stop-color="#fff3c2"/></linearGradient>
+        </defs>
+        <ellipse cx="170" cy="290" rx="158" ry="20" fill="#fff4ea" stroke="#e8c98a" stroke-width="2"/>
+        <ellipse cx="170" cy="288" rx="136" ry="13" fill="#fbe7da"/>
+        <rect x="38" y="186" width="264" height="98" rx="18" fill="#4e2a1d"/>
+        <rect x="38" y="186" width="264" height="22" rx="14" fill="#7a4632"/>
+        <g id="drips1" fill="#7a4632"></g>
+        <rect x="78" y="124" width="184" height="68" rx="16" fill="#5f3424"/>
+        <rect x="78" y="124" width="184" height="20" rx="12" fill="#85503a"/>
+        <g id="drips2" fill="#85503a"></g>
+        <g id="piping" fill="#f9b9cb" stroke="#f08fae" stroke-width="1"></g>
+        <g id="sprinkles"></g>
+        <image href="assets/flowers/peony.svg" x="22" y="228" width="46" height="46"/>
+        <image href="assets/flowers/peony.svg" x="272" y="228" width="46" height="46"/>
+        <image href="assets/flowers/peony.svg" x="146" y="218" width="50" height="50"/>
+        <image href="assets/flowers/peony.svg" x="76" y="128" width="34" height="34"/>
+        <image href="assets/flowers/peony.svg" x="230" y="128" width="34" height="34"/>
+        <g id="candles"></g>
+      </svg>
+    </div>
+
+    <div class="actions">
+      <button id="blow" class="btn" type="button">Blow out the candles</button>
+      <button id="relight" class="btn ghost" type="button" hidden>Relight &amp; wish again</button>
+    </div>
+    <p class="hint" id="cakeHint">You can also tap each flame.</p>
+
+    <div id="birthdayMsg" class="reveal-wrap" aria-live="polite">
+      <div class="inner">
+        <div class="msg-card">
+          <h3>Happy 17th Birthday, Akanksha!</h3>
+          <p>Seventeen looks wonderful on you. May every wish you just made find its way to you. ♡</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="next" type="button" data-scroll="#letter" aria-label="Continue to the letter">
+      <span>A letter is waiting</span><i aria-hidden="true">↓</i>
+    </button>
+  </div>
+</section>
+
+<!-- ============ 3 · ENVELOPE LETTER ============ -->
+<section id="letter" class="sec s-letter" data-guide="letter">
+  <img class="deco float" src="assets/stickers/heart.svg" alt="" style="--x:8%;--y:8%;--s:22px;--r:-12deg;--d:6s">
+  <img class="deco float" src="assets/stickers/clover.svg" alt="" style="--x:86%;--y:10%;--s:30px;--r:20deg;--d:8s">
+  <img class="deco twinkle" src="assets/stickers/sparkle.svg" alt="" style="--x:80%;--y:42%;--s:22px">
+  <img class="deco" src="assets/stickers/grimoire.svg" alt="" style="--x:6%;--y:44%;--s:38px;--r:10deg">
+
+  <div class="wrap center">
+    <h2>A letter, just for you</h2>
+    <p class="lead small" id="letterPrompt">Tap the seal to open it.</p>
+
+    <div class="env-wrap" id="envWrap">
+      <button id="envelope" class="envelope" type="button" aria-expanded="false" aria-controls="letterSheet" aria-label="Open the envelope from Harshit">
+        <span class="env-back"></span>
+        <span class="env-paper" aria-hidden="true"><b>To Akanksha</b><i></i><i></i><i></i></span>
+        <svg class="env-front" viewBox="0 0 340 234" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="0,0 172,128 0,234" fill="#f4b6c8"/>
+          <polygon points="340,0 168,128 340,234" fill="#f4b6c8"/>
+          <polygon points="0,234 170,104 340,234" fill="#f9c9d7"/>
+          <path d="M0 234L170 104 340 234M0 0L172 128M340 0L168 128" stroke="#e99ab3" stroke-width="1.2" fill="none"/>
+        </svg>
+        <span class="env-flap" aria-hidden="true">
+          <svg viewBox="0 0 340 132" preserveAspectRatio="none"><polygon points="0,0 340,0 170,130" fill="#f7bfd0" stroke="#e99ab3" stroke-width="1.2"/></svg>
+        </span>
+        <span class="seal" aria-hidden="true"><img src="assets/flowers/peony.svg" alt=""></span>
+      </button>
+    </div>
+
+    <div id="letterSheet" class="reveal-wrap">
+      <div class="inner">
+        <article class="paper" aria-label="Letter from Harshit">
+          <div id="letterText" class="paper-text"></div>
+        </article>
+      </div>
+    </div>
+
+    <button class="next" type="button" data-scroll="#gift" aria-label="Continue to the surprise gift">
+      <span>One more thing</span><i aria-hidden="true">↓</i>
+    </button>
+  </div>
+</section>
+
+<!-- ============ 4 · GIFT ============ -->
+<section id="gift" class="sec s-gift" data-guide="gift">
+  <img class="deco float" src="assets/stickers/star.svg" alt="" style="--x:10%;--y:10%;--s:26px;--r:-10deg;--d:6.5s">
+  <img class="deco float" src="assets/stickers/clover.svg" alt="" style="--x:84%;--y:8%;--s:32px;--r:14deg;--d:7.5s">
+  <img class="deco twinkle" src="assets/stickers/sparkle.svg" alt="" style="--x:88%;--y:48%;--s:22px">
+  <img class="deco" src="assets/flowers/peony.svg" alt="" style="--x:-14%;--y:62%;--s:min(46vw,240px);--r:-18deg;opacity:.4">
+
+  <div class="wrap center">
+    <h2>A surprise for you</h2>
+    <p class="lead small" id="giftPrompt">Go on, open it.</p>
+
+    <div class="gift-area">
+      <div class="gift-glow" aria-hidden="true"></div>
+      <button id="giftBox" class="gift" type="button" aria-expanded="false" aria-controls="giftSheet" aria-label="Open the gift box">
+        <span class="gift-body"></span>
+        <span class="gift-lid"><span class="bow"></span></span>
+      </button>
+    </div>
+
+    <div id="giftSheet" class="reveal-wrap">
+      <div class="inner">
+        <article class="paper note" aria-label="A note from Harshit">
+          <div id="giftText" class="paper-text"></div>
+        </article>
+      </div>
+    </div>
+
+    <button class="next" type="button" data-scroll="#shower" aria-label="Continue to the peony shower">
+      <span>The grand finale</span><i aria-hidden="true">↓</i>
+    </button>
+  </div>
+</section>
+
+<!-- ============ 5 · PEONY SHOWER ============ -->
+<section id="shower" class="sec s-shower" data-guide="shower">
+  <img class="deco float" src="assets/stickers/clover.svg" alt="" style="--x:8%;--y:12%;--s:30px;--r:-14deg;--d:7s">
+  <img class="deco float" src="assets/stickers/grimoire.svg" alt="" style="--x:84%;--y:14%;--s:42px;--r:10deg;--d:8s">
+  <img class="deco twinkle" src="assets/stickers/star.svg" alt="" style="--x:14%;--y:46%;--s:22px">
+  <img class="deco twinkle" src="assets/stickers/sparkle.svg" alt="" style="--x:80%;--y:50%;--s:20px;--d:3.6s">
+
+  <div class="wrap center">
+    <h2>One last thing</h2>
+    <p class="lead small">Ready for a little shower of flowers?</p>
+    <button id="showerBtn" class="btn big" type="button">PEONY SHOWER 🌸</button>
+
+    <div id="finalWish" class="reveal-wrap" aria-live="polite">
+      <div class="inner">
+        <div class="msg-card final">
+          <h3 id="finalTitle"></h3>
+          <p id="finalText"></p>
+          <p class="sign">With love, from your panda &amp; Harshit</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="foot">Made with ♡ by Harshit</footer>
+</section>
+
+</main>
+
+<!-- ============ THE PANDA ============ -->
+<div id="panda" aria-hidden="true">
+  <div class="bubble"><span></span></div>
+  <div class="p-body"><img src="assets/panda/idle.png" alt="" draggable="false"></div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
